@@ -30,4 +30,3 @@ puanlar = [45,80,85,65,95,75,45,55,65]
 sonuc = basarili_say(puanlar,70)
 print("Başarılı Oyuncu:", sonuc)
 print("Ortalama: ", ortalama_hesapla(puanlar))
-
